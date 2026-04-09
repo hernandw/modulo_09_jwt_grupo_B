@@ -1,0 +1,41 @@
+<div class="text-center">
+    <h1>Panel de Vendedor</h1>
+    <p class="lead">Administra los artículos que tienes publicados en la Venta de Garage.</p>
+    <hr>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-8">
+        <h3>📦 Mis Artículos a la Venta</h3>
+        <table class="table table-striped bg-white shadow-sm">
+            <thead class="table-dark">
+                <tr>
+                    <th>Producto</th>
+                    <th>Precio</th>
+                    <th>Estado</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Bicicleta de Montaña</td>
+                    <td>$120</td>
+                    <td><span class="badge bg-success">Disponible</span></td>
+                    <td>
+                        <button class="btn btn-sm btn-info text-white">Editar</button>
+                        <button class="btn btn-sm btn-danger">Eliminar</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card p-3 border-primary">
+            <h4>Publicar Nuevo Artículo</h4>
+            <p class="small text-muted">Recuerda subir una foto clara del producto.</p>
+            {{!-- Aquí usaremos express-fileupload pronto --}}
+            <button class="btn btn-primary w-100">+ Agregar al Garage</button>
+        </div>
+    </div>
+</div>

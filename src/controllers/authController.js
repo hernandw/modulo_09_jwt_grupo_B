@@ -24,7 +24,11 @@ const authController = {
       });
     }
   },
+  perfilUser: (req, res) => {
+    //Aqui se puede acceder a la información del usuario desde req.user
+    const userInfo = req.user; // esto seria la decoficación del token
+    res.json({ message: "perfil de usuario", user: userInfo });
+  },
 };
 
-
-export default authController
+export default authController;
