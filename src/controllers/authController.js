@@ -7,7 +7,7 @@ const authController = {
 
     //Validar que exista el usuario y la contraseña en la BBDD
 
-    if (username === "admin" && password === "password") {
+    if (username === "dalila" && password === "password") {
       const userParaElToken = {
         id: 1,
         email: "admin@gmail.com",
